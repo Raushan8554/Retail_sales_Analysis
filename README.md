@@ -1,7 +1,7 @@
-# Day 20 – Retail Sales Analysis Mini Project
+ Retail Sales Analysis Mini Project
 
 ## Project overview
-This beginner-friendly project analyzes retail orders to understand sales and profit by region, category, product, and month. It also includes a basic machine-learning model to estimate profit.
+This project analyzes retail orders to understand sales and profit by region, category, product, and month. It also includes a basic machine-learning model to estimate profit.
 
 **Dataset note:** `retail_sales.csv` is a synthetic practice dataset generated for this assignment. It is not real company/customer data.
 
@@ -51,29 +51,15 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, PostgreSQL, Power BI, 
 7. Add slicers for Date, Region, and Category. Test that they filter all visuals.
 8. Save as `Day_20_Retail_Sales_Dashboard.pbix`.
 
-## GitHub upload steps
-1. Sign in to GitHub and choose **New repository**.
-2. Repository name: `day-20-retail-sales-analysis`.
-3. Add the description: `Retail sales analysis using Python, SQL, machine learning and Power BI`.
-4. Set visibility to Public if you are comfortable sharing the synthetic dataset and code.
-5. Upload the notebook, CSV, SQL, README, and Power BI `.pbix` file.
-6. Click **Commit changes** and copy the repository URL for your submission.
 
-## 5-minute presentation script
-**Minute 1 – Introduction:** “My project is Retail Sales Analysis. The goal is to understand sales and profit patterns across regions, product categories, and months.”
+Introduction: “My project is Retail Sales Analysis. The goal is to understand sales and profit patterns across regions, product categories, and months.”
 
-**Minute 2 – Dataset and cleaning:** “I used a practice dataset containing order date, region, category, product, quantity, price, discount, sales, and profit. In Python, I checked missing values and duplicates, corrected data types, and prepared the data.”
+Dataset and cleaning:“I used a practice dataset containing order date, region, category, product, quantity, price, discount, sales, and profit. In Python, I checked missing values and duplicates, corrected data types, and prepared the data.”
 
-**Minute 3 – EDA and visualization:** “I calculated total sales, total profit, order count, and average order value. I used charts to compare sales by region, profit by category, and monthly sales trends.”
+EDA and visualization: “I calculated total sales, total profit, order count, and average order value. I used charts to compare sales by region, profit by category, and monthly sales trends.”
 
-**Minute 4 – SQL and machine learning:** “I used PostgreSQL queries for totals, grouping, monthly trends, and top products. I also trained a Random Forest regression model to estimate profit and evaluated it using MAE, RMSE, and R-squared.”
+SQL and machine learning: “I used PostgreSQL queries for totals, grouping, monthly trends, and top products. I also trained a Random Forest regression model to estimate profit and evaluated it using MAE, RMSE, and R-squared.”
 
-**Minute 5 – Power BI and conclusion:** “I created an interactive Power BI dashboard with KPI cards, charts, and slicers. This project helped me practice the complete data analytics workflow from raw data to insights and presentation.”
+Power BI and conclusion: “I created an interactive Power BI dashboard with KPI cards, charts, and slicers. This project helped me practice the complete data analytics workflow from raw data to insights and presentation.”
 
-## Important submission checklist
-- [ ] Notebook runs from top to bottom
-- [ ] SQL file and query outputs are checked in PostgreSQL
-- [ ] Power BI dashboard is saved as `.pbix`
-- [ ] README is updated with your name and GitHub repository link
-- [ ] All project files are uploaded to GitHub
-- [ ] Practice the 5-minute presentation
+
