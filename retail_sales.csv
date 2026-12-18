@@ -1,0 +1,501 @@
+order_id,order_date,region,category,product,quantity,unit_price,discount,sales,profit
+ORD0001,2025-02-02,West,Technology,Monitor,10,144.36,0.2,1154.88,203.17
+ORD0002,2025-10-10,West,Office Supplies,Paper,2,7.55,0.0,15.11,3.24
+ORD0003,2025-08-27,South,Office Supplies,Notebook,10,7.84,0.2,62.7,11.54
+ORD0004,2025-06-10,East,Technology,Monitor,1,64.77,0.1,58.3,10.43
+ORD0005,2025-06-08,South,Office Supplies,Pen Set,10,3.65,0.1,32.87,10.54
+ORD0006,2025-11-10,South,Technology,Keyboard,3,177.8,0.0,533.4,120.83
+ORD0007,2025-02-01,West,Office Supplies,Notebook,1,5.77,0.2,4.61,1.33
+ORD0008,2025-09-12,West,Office Supplies,Notebook,10,26.41,0.15,224.52,47.13
+ORD0009,2025-03-15,East,Office Supplies,Stapler,4,16.63,0.1,59.88,14.51
+ORD0010,2025-02-04,South,Furniture,Chair,2,225.94,0.05,429.28,68.3
+ORD0011,2025-07-12,East,Office Supplies,Pen Set,5,38.06,0.05,180.77,54.38
+ORD0012,2025-12-23,West,Office Supplies,Paper,4,26.8,0.05,101.83,25.47
+ORD0013,2025-09-26,,Office Supplies,Stapler,1,28.4,0.05,26.98,7.02
+ORD0014,2025-10-05,West,Office Supplies,Paper,7,5.21,0.1,32.83,7.65
+ORD0015,2025-09-19,West,Office Supplies,Paper,2,32.21,0.2,51.54,9.84
+ORD0016,2025-10-14,East,Office Supplies,Stapler,6,8.51,0.0,51.05,15.07
+ORD0017,2025-07-07,North,Furniture,Desk,7,405.65,0.1,2555.56,256.12
+ORD0018,2025-02-16,South,Furniture,Table,2,71.22,0.15,121.08,9.47
+ORD0019,2025-11-03,West,Technology,Monitor,8,271.03,0.05,2059.86,399.23
+ORD0020,2025-06-14,South,Furniture,Desk,2,469.98,0.15,798.97,103.5
+ORD0021,2025-07-02,East,Technology,Monitor,10,237.39,0.2,1899.09,287.56
+ORD0022,2025-05-16,North,Office Supplies,Paper,10,26.21,0.0,262.09,83.9
+ORD0023,2025-03-08,West,Technology,Monitor,6,144.48,0.0,866.88,173.5
+ORD0024,2025-12-05,West,Furniture,Chair,4,397.21,0.05,1509.39,209.59
+ORD0025,2025-10-13,North,Office Supplies,Pen Set,8,27.3,0.2,174.69,36.51
+ORD0026,2025-08-24,West,Furniture,Bookshelf,9,143.19,0.2,1030.96,93.32
+ORD0027,2025-05-27,West,Technology,Headphones,3,25.31,0.15,64.53,7.75
+ORD0028,2025-10-28,West,Furniture,Table,3,56.9,0.2,136.56,10.23
+ORD0029,2025-07-19,East,Office Supplies,Stapler,9,6.75,0.2,48.58,10.87
+ORD0030,2025-06-11,North,Furniture,Bookshelf,7,102.95,0.0,720.65,108.85
+ORD0031,2025-06-14,North,Technology,Monitor,6,189.29,0.2,908.59,115.14
+ORD0032,2025-03-24,West,Technology,Mouse,8,64.34,0.05,488.99,88.58
+ORD0033,2025-02-03,East,Furniture,Table,3,98.21,0.15,250.44,13.92
+ORD0034,2025-07-22,East,Technology,Monitor,7,200.03,0.1,1260.2,231.52
+ORD0035,2025-11-21,East,Office Supplies,Pen Set,2,13.58,0.0,27.16,7.94
+ORD0036,2025-01-24,East,Furniture,Desk,7,222.13,0.2,1243.92,52.33
+ORD0037,2025-11-10,South,Office Supplies,Notebook,3,23.75,0.1,64.13,14.42
+ORD0038,2025-10-30,East,Furniture,Bookshelf,7,178.62,0.05,1187.83,129.42
+ORD0039,2025-04-12,North,Furniture,Bookshelf,6,376.25,0.05,2144.63,291.84
+ORD0040,2025-08-19,South,Office Supplies,Stapler,6,33.82,0.05,192.78,52.59
+ORD0041,2025-03-02,South,Technology,Keyboard,9,30.84,0.2,222.03,34.06
+ORD0042,2025-10-04,South,Technology,Keyboard,8,19.18,0.1,138.13,27.26
+ORD0043,2025-09-13,South,Technology,Monitor,7,119.0,0.0,833.01,171.61
+ORD0044,2025-05-10,North,Office Supplies,Paper,7,26.35,0.05,175.25,48.59
+ORD0045,2025-01-25,West,Office Supplies,Stapler,5,39.59,0.0,197.94,51.03
+ORD0046,2025-12-21,North,Furniture,Table,10,240.68,0.05,2286.42,321.9
+ORD0047,2025-06-12,West,Technology,Mouse,5,57.94,0.1,260.74,35.42
+ORD0048,2025-11-22,North,Technology,Keyboard,3,154.71,0.0,464.12,82.54
+ORD0049,2025-09-05,East,Office Supplies,Paper,9,30.99,0.15,237.08,44.4
+ORD0050,2025-10-12,West,Technology,Monitor,6,111.46,0.1,601.88,135.95
+ORD0051,2025-10-05,East,Furniture,Bookshelf,5,429.63,0.2,1718.52,98.22
+ORD0052,2025-03-13,North,Furniture,Bookshelf,2,461.15,0.05,876.18,140.19
+ORD0053,2025-05-13,North,Technology,Keyboard,3,279.33,0.0,837.98,182.93
+ORD0054,2025-06-20,East,Furniture,Desk,3,327.87,0.2,786.89,79.63
+ORD0055,2025-07-01,South,Office Supplies,Paper,7,31.72,0.2,177.61,36.92
+ORD0056,2025-01-16,West,Office Supplies,Stapler,8,26.86,0.1,193.36,39.53
+ORD0057,2025-07-19,South,Technology,Mouse,9,228.75,0.15,1749.9,248.33
+ORD0058,2025-02-26,South,Technology,Headphones,5,295.88,0.05,1405.43,257.28
+ORD0059,2025-09-29,North,Furniture,Chair,3,464.61,0.1,1254.45,91.4
+ORD0060,2025-09-07,West,Technology,Headphones,1,46.15,0.15,39.22,5.18
+ORD0061,2025-12-03,North,Office Supplies,Stapler,4,25.63,0.2,82.02,15.65
+ORD0062,2025-09-29,West,Office Supplies,Paper,6,17.25,0.15,87.98,21.69
+ORD0063,2025-05-14,East,Technology,Keyboard,5,114.19,0.2,456.76,55.83
+ORD0064,2025-12-20,South,Furniture,Chair,3,118.17,0.15,301.33,16.62
+ORD0065,2025-05-30,North,Furniture,Table,6,221.73,0.2,1064.32,28.45
+ORD0066,2025-04-29,South,Furniture,Chair,4,263.55,0.0,1054.2,139.58
+ORD0067,2025-11-27,South,Furniture,Chair,6,328.23,0.0,1969.4,231.8
+ORD0068,2025-05-16,North,Furniture,Table,8,163.73,0.05,1244.38,120.84
+ORD0069,2025-01-28,North,Office Supplies,Paper,4,26.83,0.1,96.59,19.52
+ORD0070,2025-06-21,East,Technology,Mouse,4,59.3,0.0,237.2,54.48
+ORD0071,2025-10-18,South,Furniture,Table,7,497.51,0.1,3134.31,321.2
+ORD0072,2025-03-11,East,Office Supplies,Pen Set,8,5.87,0.1,42.28,9.49
+ORD0073,2025-06-18,South,Office Supplies,Stapler,10,5.91,0.1,53.23,9.42
+ORD0074,2025-02-17,North,Technology,Monitor,1,144.71,0.0,144.71,28.11
+ORD0075,2025-09-08,South,Furniture,Desk,8,127.3,0.0,1018.4,179.43
+ORD0076,2025-06-23,East,Furniture,Chair,1,435.5,0.0,435.5,56.44
+ORD0077,2025-05-01,North,Technology,Mouse,5,237.47,0.1,1068.6,126.07
+ORD0078,2025-03-24,West,Technology,Headphones,5,209.73,0.05,996.21,168.36
+ORD0079,2025-07-26,North,Furniture,Desk,9,52.27,0.15,399.83,38.57
+ORD0080,2025-09-02,North,Office Supplies,Paper,2,25.57,0.1,46.02,12.18
+ORD0081,2025-12-10,South,Technology,Monitor,7,16.35,0.2,91.57,11.05
+ORD0082,2025-06-09,East,Technology,Headphones,9,87.47,0.2,629.75,109.97
+ORD0083,2025-02-28,South,Technology,Mouse,8,105.74,0.2,676.76,98.73
+ORD0084,2025-10-31,North,Technology,Monitor,4,37.26,0.05,141.59,26.0
+ORD0085,2025-08-18,North,Furniture,Bookshelf,9,179.06,0.15,1369.82,127.12
+ORD0086,2025-09-13,West,Furniture,Table,2,111.28,0.0,222.57,35.33
+ORD0087,2025-02-05,North,Office Supplies,Notebook,6,36.1,0.2,173.27,32.04
+ORD0088,2025-04-25,,Office Supplies,Notebook,7,24.59,0.0,172.15,49.89
+ORD0089,2025-10-08,West,Office Supplies,Paper,2,35.21,0.0,70.42,18.23
+ORD0090,2025-10-31,East,Technology,Keyboard,6,127.91,0.15,652.33,97.32
+ORD0091,2025-06-08,South,Office Supplies,Paper,2,32.25,0.1,58.05,12.91
+ORD0092,2025-10-21,North,Furniture,Table,1,215.65,0.1,194.09,16.79
+ORD0093,2025-11-04,South,Technology,Keyboard,7,259.81,0.0,1818.67,315.46
+ORD0094,2025-05-22,East,Furniture,Bookshelf,9,273.0,0.15,2088.44,213.85
+ORD0095,2025-11-24,East,Office Supplies,Stapler,5,32.33,0.0,161.64,51.03
+ORD0096,2025-04-16,East,Technology,Mouse,8,21.59,0.2,138.21,17.64
+ORD0097,2025-03-29,North,Furniture,Desk,7,303.07,0.05,2015.38,258.88
+ORD0098,2025-09-07,North,Furniture,Bookshelf,5,207.29,0.15,880.97,88.9
+ORD0099,2025-08-21,South,Technology,Monitor,1,287.15,0.05,272.79,54.45
+ORD0100,2025-02-21,South,Office Supplies,Pen Set,3,21.84,0.0,65.51,18.27
+ORD0101,2025-10-31,West,Technology,Keyboard,1,288.41,0.1,259.57,45.34
+ORD0102,2025-03-14,West,Technology,Keyboard,3,232.97,0.0,698.91,134.35
+ORD0103,2025-10-21,South,Furniture,Table,6,173.1,0.0,1038.6,121.93
+ORD0104,2025-01-03,North,Technology,Monitor,7,169.57,0.1,1068.32,214.98
+ORD0105,2025-10-18,North,Furniture,Bookshelf,6,204.49,0.15,1042.89,92.62
+ORD0106,2025-10-15,North,Office Supplies,Notebook,3,36.05,0.15,91.93,19.7
+ORD0107,2025-10-12,West,Technology,Headphones,7,132.87,0.0,930.07,231.53
+ORD0108,2025-08-31,North,Office Supplies,Stapler,9,11.44,0.05,97.81,24.41
+ORD0109,2025-06-22,South,Technology,Headphones,1,236.55,0.2,189.24,26.56
+ORD0110,2025-09-15,South,Furniture,Table,5,89.06,0.0,445.31,89.59
+ORD0111,2025-04-12,South,Technology,Keyboard,4,74.2,0.1,267.12,48.16
+ORD0112,2025-10-12,East,Technology,Keyboard,4,188.32,0.1,677.94,124.33
+ORD0113,2025-07-22,West,Office Supplies,Paper,2,7.81,0.2,12.49,1.21
+ORD0114,2025-06-17,West,Office Supplies,Stapler,1,25.66,0.0,25.66,7.59
+ORD0115,2025-07-04,East,Office Supplies,Notebook,3,2.09,0.2,5.01,0.7
+ORD0116,2025-07-27,East,Office Supplies,Paper,1,7.79,0.15,6.62,1.63
+ORD0117,2025-01-14,East,Technology,Headphones,7,221.96,0.05,1476.04,307.9
+ORD0118,2025-02-21,West,Furniture,Bookshelf,10,113.3,0.2,906.41,77.77
+ORD0119,2025-03-31,West,Office Supplies,Pen Set,3,22.19,0.2,53.26,11.28
+ORD0120,2025-02-11,East,Furniture,Desk,10,377.1,0.2,3016.8,269.01
+ORD0121,2025-06-10,East,Furniture,Bookshelf,8,334.12,0.2,2138.39,183.58
+ORD0122,2025-09-01,East,Furniture,Desk,2,343.72,0.15,584.32,59.58
+ORD0123,2025-08-27,West,Office Supplies,Pen Set,9,11.37,0.0,102.36,28.8
+ORD0124,2025-06-21,West,Office Supplies,Paper,3,27.64,0.2,66.34,13.28
+ORD0125,2025-11-09,South,Office Supplies,Stapler,6,11.69,0.15,59.64,14.23
+ORD0126,2025-07-26,South,Furniture,Bookshelf,10,352.15,0.1,3169.36,364.37
+ORD0127,2025-01-29,West,Office Supplies,Stapler,4,14.24,0.1,51.28,12.95
+ORD0128,2025-10-07,West,Furniture,Desk,7,144.78,0.2,810.75,37.38
+ORD0129,2025-07-29,East,Office Supplies,Paper,1,20.26,0.15,17.22,5.13
+ORD0130,2025-08-20,South,Furniture,Bookshelf,7,151.17,0.05,1005.28,174.77
+ORD0131,2025-07-26,South,Furniture,Table,3,33.53,0.2,80.47,8.54
+ORD0132,2025-07-22,West,Office Supplies,Notebook,2,16.82,0.1,30.28,6.2
+ORD0133,2025-02-03,East,Office Supplies,Notebook,1,39.27,0.1,35.34,8.15
+ORD0134,2025-07-24,North,Technology,Monitor,8,92.13,0.1,663.34,90.49
+ORD0135,2025-10-18,West,Furniture,Chair,2,265.36,0.1,477.65,47.1
+ORD0136,2025-04-21,West,Furniture,Chair,10,74.74,0.0,747.44,142.8
+ORD0137,2025-08-09,South,Technology,Mouse,2,29.65,0.1,53.38,7.53
+ORD0138,2025-01-12,West,Office Supplies,Paper,9,30.46,0.15,232.98,42.8
+ORD0139,2025-05-07,South,Technology,Headphones,3,265.53,0.0,796.6,155.56
+ORD0140,2025-06-09,North,Furniture,Bookshelf,1,235.07,0.0,235.07,36.02
+ORD0141,2025-12-25,East,Office Supplies,Paper,4,33.28,0.0,133.11,34.99
+ORD0142,2025-03-20,West,Furniture,Chair,1,376.76,0.05,357.93,48.42
+ORD0143,2025-04-11,East,Furniture,Table,8,133.02,0.1,957.74,126.66
+ORD0144,2025-05-30,South,Office Supplies,Paper,1,33.28,0.0,33.28,10.28
+ORD0145,2025-12-29,West,Office Supplies,Notebook,10,35.25,0.15,299.65,45.32
+ORD0146,2025-11-08,East,Office Supplies,Pen Set,2,12.99,0.05,24.67,5.37
+ORD0147,2025-01-13,West,Office Supplies,Stapler,4,3.88,0.2,12.41,0.45
+ORD0148,2025-03-27,East,Furniture,Bookshelf,3,386.22,0.05,1100.72,155.44
+ORD0149,2025-10-27,West,Office Supplies,Pen Set,2,27.71,0.1,49.88,11.71
+ORD0150,2025-01-22,West,Technology,Keyboard,3,269.94,0.2,647.85,109.03
+ORD0151,2025-11-09,South,Office Supplies,Pen Set,9,24.26,0.2,174.67,29.14
+ORD0152,2025-04-13,North,Technology,Keyboard,3,43.26,0.1,116.8,20.14
+ORD0153,2025-12-01,South,Furniture,Table,2,55.98,0.05,106.36,16.98
+ORD0154,2025-04-18,North,Technology,Mouse,3,268.18,0.15,683.87,73.33
+ORD0155,2025-06-08,East,Furniture,Bookshelf,5,384.51,0.0,1922.54,345.22
+ORD0156,2025-08-30,East,Furniture,Desk,1,182.25,0.0,182.25,31.74
+ORD0157,2025-02-16,West,Office Supplies,Notebook,9,38.89,0.2,280.03,55.5
+ORD0158,2025-07-23,North,Furniture,Table,6,180.91,0.2,868.37,88.51
+ORD0159,2025-07-04,South,Technology,Monitor,6,131.47,0.05,749.38,114.14
+ORD0160,2025-10-14,South,Office Supplies,Stapler,4,23.58,0.05,89.61,23.75
+ORD0161,2025-12-30,South,Furniture,Bookshelf,4,207.94,0.05,790.17,128.39
+ORD0162,2025-08-31,South,Technology,Headphones,4,76.14,0.1,274.12,42.24
+ORD0163,2025-05-30,West,Office Supplies,Paper,2,37.93,0.1,68.27,16.68
+ORD0164,2025-05-29,East,Furniture,Table,6,48.11,0.2,230.95,14.91
+ORD0165,2025-06-02,East,Furniture,Bookshelf,2,248.91,0.2,398.25,14.67
+ORD0166,2025-10-25,North,Office Supplies,Paper,9,12.27,0.15,93.89,19.03
+ORD0167,2025-04-28,West,Technology,Mouse,3,290.14,0.1,783.39,118.19
+ORD0168,2025-03-02,South,Technology,Headphones,9,121.72,0.1,985.95,166.35
+ORD0169,2025-05-03,North,Furniture,Table,8,203.89,0.15,1386.47,156.14
+ORD0170,2025-01-09,North,Technology,Keyboard,9,96.05,0.0,864.48,198.31
+ORD0171,2025-02-08,West,Furniture,Desk,5,344.12,0.15,1462.49,143.64
+ORD0172,2025-02-02,North,Furniture,Bookshelf,5,130.73,0.1,588.3,40.03
+ORD0173,2025-10-09,North,Technology,Keyboard,6,130.42,0.2,626.03,91.68
+ORD0174,2025-09-21,North,Technology,Headphones,9,195.76,0.05,1673.72,308.52
+ORD0175,2025-09-12,East,Furniture,Table,5,361.72,0.2,1446.9,92.14
+ORD0176,2025-06-18,West,Office Supplies,Pen Set,10,4.27,0.0,42.73,12.46
+ORD0177,2025-09-19,West,Office Supplies,Stapler,1,18.91,0.2,15.13,1.14
+ORD0178,2025-02-28,North,Technology,Mouse,4,68.97,0.0,275.87,69.28
+ORD0179,2025-11-25,East,Technology,Monitor,6,293.13,0.2,1407.03,195.74
+ORD0180,2025-07-02,East,Technology,Mouse,6,169.9,0.1,917.44,94.79
+ORD0181,2025-12-09,East,Furniture,Desk,9,214.01,0.05,1829.77,266.98
+ORD0182,2025-02-25,North,Technology,Monitor,5,280.25,0.05,1331.16,200.63
+ORD0183,2025-07-01,North,Technology,Headphones,9,161.99,0.05,1385.02,262.32
+ORD0184,2025-09-12,West,Technology,Mouse,2,33.05,0.05,62.79,13.42
+ORD0185,2025-06-30,East,Furniture,Bookshelf,8,320.36,0.05,2434.74,418.04
+ORD0186,2025-06-12,South,Office Supplies,Notebook,1,37.94,0.2,30.35,5.55
+ORD0187,2025-03-02,North,Technology,Monitor,5,106.41,0.0,532.05,129.3
+ORD0188,2025-05-20,North,Furniture,Table,8,470.23,0.2,3009.5,87.62
+ORD0189,2025-03-29,East,Furniture,Bookshelf,1,497.56,0.1,447.81,44.06
+ORD0190,2025-04-21,North,Furniture,Table,1,137.14,0.15,116.57,17.56
+ORD0191,2025-09-07,East,Technology,Mouse,5,150.53,0.2,602.14,72.33
+ORD0192,2025-08-19,South,Furniture,Table,5,432.43,0.05,2054.03,300.78
+ORD0193,2025-08-10,South,Office Supplies,Stapler,10,32.86,0.2,262.89,41.49
+ORD0194,2025-05-13,North,Furniture,Desk,5,380.25,0.05,1806.17,247.74
+ORD0195,2025-12-17,West,Technology,Monitor,3,92.69,0.2,222.45,38.41
+ORD0196,2025-02-01,East,Technology,Mouse,3,165.88,0.0,497.63,99.41
+ORD0197,2025-05-06,South,Office Supplies,Pen Set,8,13.72,0.1,98.76,21.67
+ORD0198,2025-02-13,East,Technology,Headphones,8,34.93,0.1,251.5,48.49
+ORD0199,2025-05-04,North,Technology,Mouse,5,83.61,0.2,334.46,47.65
+ORD0200,2025-12-18,North,Furniture,Bookshelf,3,177.51,0.05,505.9,76.49
+ORD0201,2025-05-14,South,Office Supplies,Pen Set,9,37.34,0.05,319.26,79.69
+ORD0202,2025-11-28,West,Furniture,Chair,9,318.35,0.2,2292.14,136.13
+ORD0203,2025-06-30,South,Furniture,Desk,8,254.28,0.0,2034.27,341.22
+ORD0204,2025-09-13,,Furniture,Table,6,81.07,0.0,486.41,57.31
+ORD0205,2025-06-16,East,Office Supplies,Paper,7,17.26,0.2,96.67,21.66
+ORD0206,2025-04-08,North,Technology,Monitor,10,113.22,0.05,1075.62,170.3
+ORD0207,2025-10-06,East,Office Supplies,Notebook,7,27.89,0.2,156.19,32.69
+ORD0208,2025-12-20,East,Technology,Keyboard,9,90.44,0.05,773.29,130.55
+ORD0209,2025-04-07,West,Furniture,Chair,10,154.36,0.05,1466.43,202.56
+ORD0210,2025-10-12,North,Furniture,Table,8,207.81,0.2,1329.98,94.08
+ORD0211,2025-04-06,East,Furniture,Bookshelf,4,127.76,0.2,408.83,21.43
+ORD0212,2025-09-19,North,Office Supplies,Notebook,4,9.18,0.0,36.7,9.82
+ORD0213,2025-10-15,North,Furniture,Desk,8,354.49,0.2,2268.73,177.01
+ORD0214,2025-06-14,North,Furniture,Chair,10,373.01,0.2,2984.11,303.23
+ORD0215,2025-09-26,North,Technology,Keyboard,2,147.19,0.0,294.38,61.94
+ORD0216,2025-04-10,West,Office Supplies,Stapler,3,7.13,0.0,21.39,6.52
+ORD0217,2025-01-29,West,Office Supplies,Notebook,5,8.15,0.2,32.62,6.96
+ORD0218,2025-02-05,North,Furniture,Chair,3,429.97,0.0,1289.91,218.48
+ORD0219,2025-06-13,North,Office Supplies,Paper,6,6.88,0.05,39.19,11.18
+ORD0220,2025-11-26,East,Office Supplies,Notebook,8,22.04,0.2,141.08,28.58
+ORD0221,2025-02-16,East,Technology,Monitor,7,48.59,0.05,323.09,73.26
+ORD0222,2025-06-16,East,Furniture,Table,4,459.18,0.15,1561.22,129.36
+ORD0223,2025-09-14,West,Technology,Monitor,8,241.64,0.0,1933.13,540.65
+ORD0224,2025-03-15,North,Office Supplies,Pen Set,4,39.49,0.05,150.07,39.48
+ORD0225,2025-09-21,South,Furniture,Table,1,209.91,0.05,199.41,29.66
+ORD0226,2025-04-22,West,Office Supplies,Notebook,8,27.02,0.2,172.94,31.65
+ORD0227,2025-10-23,South,Furniture,Chair,10,262.93,0.15,2234.94,176.65
+ORD0228,2025-07-31,East,Furniture,Table,1,474.22,0.05,450.51,60.2
+ORD0229,2025-07-19,South,Furniture,Table,3,131.48,0.15,335.29,50.92
+ORD0230,2025-03-06,East,Office Supplies,Paper,3,28.98,0.0,86.94,19.29
+ORD0231,2025-06-19,North,Office Supplies,Stapler,2,9.66,0.1,17.38,3.5
+ORD0232,2025-11-09,West,Office Supplies,Notebook,4,38.95,0.0,155.8,41.35
+ORD0233,2025-01-08,South,Office Supplies,Pen Set,9,6.56,0.0,59.08,19.38
+ORD0234,2025-10-04,West,Technology,Keyboard,1,52.77,0.0,52.77,11.66
+ORD0235,2025-06-29,East,Furniture,Table,4,364.99,0.15,1240.97,72.34
+ORD0236,2025-09-20,North,Furniture,Chair,2,152.53,0.15,259.3,27.27
+ORD0237,2025-08-31,North,Office Supplies,Pen Set,10,31.07,0.15,264.1,62.02
+ORD0238,2025-06-07,South,Technology,Mouse,7,274.29,0.05,1824.04,388.92
+ORD0239,2025-04-23,East,Technology,Monitor,5,192.71,0.15,819.02,112.0
+ORD0240,2025-08-17,North,Office Supplies,Stapler,1,5.3,0.2,4.24,-0.11
+ORD0241,2025-02-21,West,Office Supplies,Stapler,8,30.9,0.05,234.81,70.48
+ORD0242,2025-08-02,East,Furniture,Chair,7,261.15,0.15,1553.85,200.54
+ORD0243,2025-02-04,East,Technology,Keyboard,5,152.25,0.1,685.14,138.9
+ORD0244,2025-08-26,North,Furniture,Bookshelf,5,131.95,0.1,593.78,72.35
+ORD0245,2025-08-18,North,Furniture,Table,6,297.89,0.15,1519.25,123.7
+ORD0246,2025-01-31,West,Office Supplies,Pen Set,7,17.67,0.05,117.48,24.61
+ORD0247,2025-10-04,West,Technology,Headphones,10,230.49,0.1,2074.38,377.22
+ORD0248,2025-06-01,West,Technology,Mouse,3,89.92,0.0,269.75,62.61
+ORD0249,2025-10-15,East,Furniture,Bookshelf,8,125.81,0.2,805.21,69.93
+ORD0250,2025-01-16,West,Office Supplies,Paper,5,36.43,0.1,163.94,38.76
+ORD0251,2025-03-07,South,Technology,Mouse,7,174.82,0.1,1101.38,233.44
+ORD0252,2025-06-30,West,Furniture,Table,4,89.8,0.1,323.27,26.59
+ORD0253,2025-03-10,North,Technology,Keyboard,2,172.88,0.15,293.9,46.52
+ORD0254,2025-05-01,North,Technology,Headphones,3,33.51,0.2,80.42,12.55
+ORD0255,2025-08-30,South,Technology,Keyboard,6,141.74,0.15,722.85,115.47
+ORD0256,2025-02-22,North,Office Supplies,Notebook,1,22.88,0.15,19.45,5.0
+ORD0257,2025-09-05,East,Office Supplies,Stapler,2,20.77,0.15,35.32,9.31
+ORD0258,2025-02-07,East,Technology,Headphones,4,78.96,0.1,284.25,50.46
+ORD0259,2025-03-05,North,Technology,Mouse,6,188.97,0.15,963.72,171.65
+ORD0260,2025-08-03,North,Office Supplies,Paper,5,3.62,0.2,14.47,1.2
+ORD0261,2025-10-17,East,Technology,Mouse,1,249.96,0.0,249.96,54.18
+ORD0262,2025-03-04,West,Office Supplies,Pen Set,10,30.99,0.15,263.46,58.85
+ORD0263,2025-04-20,West,Technology,Headphones,2,37.27,0.1,67.09,10.71
+ORD0264,2025-12-04,East,Furniture,Bookshelf,6,377.69,0.15,1926.23,85.64
+ORD0265,2025-12-28,North,Furniture,Desk,8,485.65,0.1,3496.65,466.14
+ORD0266,2025-08-01,North,Furniture,Desk,3,473.01,0.0,1419.02,283.95
+ORD0267,2025-06-13,North,Furniture,Desk,2,320.77,0.2,513.23,20.17
+ORD0268,2025-05-07,South,Technology,Monitor,10,57.92,0.2,463.36,50.15
+ORD0269,2025-08-12,East,Furniture,Desk,8,187.47,0.15,1274.81,85.27
+ORD0270,2025-08-04,West,Furniture,Chair,5,335.87,0.05,1595.4,193.82
+ORD0271,2025-04-18,South,Technology,Keyboard,3,210.95,0.0,632.84,132.41
+ORD0272,2025-01-09,East,Technology,Monitor,5,163.73,0.15,695.87,82.8
+ORD0273,2025-02-25,South,Technology,Monitor,8,18.93,0.0,151.41,31.19
+ORD0274,2025-12-16,East,Furniture,Chair,4,308.95,0.15,1050.44,77.02
+ORD0275,2025-06-02,West,Office Supplies,Pen Set,8,2.85,0.0,22.77,6.46
+ORD0276,2025-06-26,West,Furniture,Table,3,327.21,0.2,785.3,46.1
+ORD0277,2025-06-20,North,Furniture,Desk,10,188.05,0.1,1692.49,147.63
+ORD0278,2025-10-13,South,Technology,Keyboard,9,107.31,0.05,917.52,180.98
+ORD0279,2025-01-24,North,Office Supplies,Paper,10,18.1,0.05,171.94,44.34
+ORD0280,2025-01-31,South,Office Supplies,Paper,10,34.66,0.0,346.62,101.95
+ORD0281,2025-04-11,East,Furniture,Table,9,488.97,0.05,4180.67,533.36
+ORD0282,2025-06-27,East,Technology,Mouse,4,72.05,0.1,259.39,47.3
+ORD0283,2025-09-02,North,Furniture,Desk,5,249.26,0.05,1183.98,182.35
+ORD0284,2025-06-29,South,Office Supplies,Pen Set,3,3.48,0.1,9.4,3.37
+ORD0285,2025-06-11,North,Office Supplies,Notebook,7,37.6,0.15,223.73,44.17
+ORD0286,2025-12-09,East,Furniture,Desk,8,190.52,0.0,1524.18,232.09
+ORD0287,2025-02-28,South,Office Supplies,Notebook,5,12.05,0.15,51.23,9.08
+ORD0288,2025-07-28,North,Technology,Headphones,3,93.06,0.05,265.23,52.15
+ORD0289,2025-07-17,North,Furniture,Desk,10,72.17,0.05,685.65,96.99
+ORD0290,2025-06-22,South,Technology,Monitor,10,279.63,0.2,2237.04,316.98
+ORD0291,2025-10-22,East,Technology,Headphones,8,270.22,0.2,1729.4,262.47
+ORD0292,2025-04-08,North,Office Supplies,Notebook,10,31.26,0.0,312.63,81.96
+ORD0293,2025-12-15,South,Technology,Keyboard,7,242.78,0.15,1444.53,227.93
+ORD0294,2025-05-02,South,Technology,Headphones,5,27.1,0.2,108.4,13.39
+ORD0295,2025-07-18,East,Technology,Headphones,2,269.72,0.05,512.46,90.85
+ORD0296,2025-07-10,East,Furniture,Desk,3,101.35,0.15,258.43,26.63
+ORD0297,2025-11-07,East,Furniture,Table,10,398.82,0.05,3788.78,487.66
+ORD0298,2025-06-10,South,Office Supplies,Paper,6,24.2,0.05,137.93,34.37
+ORD0299,2025-04-14,North,Office Supplies,Notebook,4,24.72,0.1,88.99,20.1
+ORD0300,2025-01-08,West,Office Supplies,Stapler,6,6.51,0.05,37.11,9.78
+ORD0301,2025-05-13,South,Technology,Keyboard,3,182.48,0.05,520.06,90.44
+ORD0302,2025-10-29,West,Technology,Monitor,10,144.78,0.15,1230.59,226.04
+ORD0303,2025-01-04,East,Office Supplies,Notebook,6,15.5,0.2,74.38,13.58
+ORD0304,2025-11-24,North,Furniture,Desk,2,149.05,0.15,253.39,27.26
+ORD0305,2025-07-18,West,Technology,Monitor,2,201.81,0.05,383.43,75.89
+ORD0306,2025-02-21,South,Office Supplies,Pen Set,2,22.41,0.1,40.34,8.54
+ORD0307,2025-04-21,South,Furniture,Desk,6,122.57,0.05,698.65,92.31
+ORD0308,2025-07-22,East,Furniture,Chair,4,392.77,0.05,1492.54,245.56
+ORD0309,2025-04-26,West,Technology,Monitor,2,241.2,0.2,385.91,59.62
+ORD0310,2025-02-09,West,Office Supplies,Paper,5,6.81,0.15,28.94,6.05
+ORD0311,2025-09-01,East,Technology,Monitor,9,194.25,0.2,1398.6,143.37
+ORD0312,2025-09-03,East,Office Supplies,Notebook,1,34.69,0.15,29.49,6.75
+ORD0313,2025-02-13,South,Technology,Keyboard,9,215.58,0.05,1843.18,359.87
+ORD0314,2025-04-13,East,Office Supplies,Notebook,2,28.91,0.1,52.04,13.46
+ORD0315,2025-03-31,West,Furniture,Desk,7,50.29,0.0,352.05,47.2
+ORD0316,2025-08-29,South,Office Supplies,Pen Set,8,18.57,0.0,148.59,42.84
+ORD0317,2025-09-24,South,Furniture,Desk,3,497.65,0.1,1343.67,147.97
+ORD0318,2025-09-23,South,Furniture,Table,4,112.03,0.2,358.5,21.01
+ORD0319,2025-12-09,South,Office Supplies,Notebook,10,11.98,0.0,119.84,29.73
+ORD0320,2025-10-08,South,Office Supplies,Notebook,2,24.06,0.0,48.11,14.8
+ORD0321,2025-04-28,East,Technology,Keyboard,8,211.58,0.1,1523.39,206.41
+ORD0322,2025-02-09,East,Furniture,Desk,2,372.1,0.0,744.21,136.33
+ORD0323,2025-08-13,East,Office Supplies,Paper,8,4.14,0.2,26.49,2.27
+ORD0324,2025-12-01,East,Office Supplies,Pen Set,6,20.58,0.0,123.47,38.56
+ORD0325,2025-12-22,North,Furniture,Chair,6,254.49,0.2,1221.58,96.7
+ORD0326,2025-03-26,South,Furniture,Table,3,202.29,0.05,576.54,97.4
+ORD0327,2025-03-28,North,Office Supplies,Pen Set,8,35.14,0.05,267.06,69.9
+ORD0328,2025-01-14,North,Furniture,Desk,7,141.64,0.1,892.34,91.65
+ORD0329,2025-02-21,West,Technology,Headphones,2,27.79,0.2,44.47,5.57
+ORD0330,2025-07-22,South,Furniture,Table,4,309.74,0.2,991.16,52.24
+ORD0331,2025-07-19,South,Furniture,Chair,4,402.37,0.1,1448.52,123.66
+ORD0332,2025-05-16,West,Office Supplies,Notebook,3,14.53,0.1,39.24,10.79
+ORD0333,2025-04-24,South,Office Supplies,Paper,5,6.08,0.1,27.35,6.04
+ORD0334,2025-10-30,West,Technology,Keyboard,1,280.47,0.15,238.4,45.85
+ORD0335,2025-06-17,South,Technology,Headphones,10,34.56,0.15,293.73,42.78
+ORD0336,2025-10-23,West,Office Supplies,Paper,8,28.5,0.0,227.97,54.66
+ORD0337,2025-12-18,North,Technology,Monitor,5,230.49,0.1,1037.22,189.52
+ORD0338,2025-04-26,East,Technology,Mouse,5,177.9,0.2,711.59,102.98
+ORD0339,2025-03-15,West,Furniture,Bookshelf,7,401.41,0.15,2388.41,169.22
+ORD0340,2025-12-14,East,Furniture,Table,2,277.88,0.1,500.18,46.25
+ORD0341,2025-08-20,West,Furniture,Bookshelf,2,418.9,0.05,795.9,96.86
+ORD0342,2025-04-17,South,Furniture,Bookshelf,5,369.96,0.05,1757.31,222.49
+ORD0343,2025-08-15,West,Office Supplies,Notebook,4,21.2,0.0,84.78,20.51
+ORD0344,2025-07-07,West,Technology,Keyboard,4,247.48,0.2,791.95,83.49
+ORD0345,2025-11-27,West,Technology,Mouse,2,278.14,0.0,556.28,132.67
+ORD0346,2025-04-04,West,Furniture,Bookshelf,9,45.92,0.15,351.31,39.69
+ORD0347,2025-12-28,West,Office Supplies,Pen Set,9,22.23,0.0,200.09,61.01
+ORD0348,2025-12-08,West,Furniture,Bookshelf,5,75.47,0.05,358.5,47.91
+ORD0349,2025-03-07,West,Technology,Keyboard,10,76.31,0.1,686.81,120.47
+ORD0350,2025-03-02,West,Furniture,Desk,10,459.31,0.2,3674.51,260.57
+ORD0351,2025-07-14,West,Furniture,Bookshelf,7,37.75,0.15,224.59,22.0
+ORD0352,2025-01-17,South,Furniture,Chair,4,269.58,0.0,1078.3,209.67
+ORD0353,2025-04-20,East,Office Supplies,Notebook,2,8.57,0.1,15.43,2.86
+ORD0354,2025-06-08,South,Technology,Monitor,6,157.29,0.05,896.58,204.69
+ORD0355,2025-12-20,East,Office Supplies,Notebook,3,25.47,0.05,72.59,21.45
+ORD0356,2025-12-29,North,Office Supplies,Notebook,6,3.57,0.15,18.19,4.08
+ORD0357,2025-02-25,South,Technology,Headphones,4,173.91,0.0,695.65,123.28
+ORD0358,2025-11-22,North,Furniture,Desk,7,87.48,0.05,581.72,53.8
+ORD0359,2025-02-03,North,Furniture,Chair,8,239.27,0.0,1914.17,361.22
+ORD0360,2025-10-01,North,Technology,Keyboard,5,233.78,0.2,935.13,101.23
+ORD0361,2025-11-05,South,Office Supplies,Paper,5,38.13,0.0,190.63,51.85
+ORD0362,2025-11-22,East,Furniture,Bookshelf,5,44.84,0.1,201.79,14.45
+ORD0363,2025-03-23,South,Office Supplies,Stapler,1,20.73,0.05,19.69,4.69
+ORD0364,2025-11-23,West,Office Supplies,Notebook,5,33.28,0.2,133.11,25.44
+ORD0365,2025-02-12,East,Office Supplies,Paper,4,18.05,0.05,68.61,14.56
+ORD0366,2025-07-09,West,Furniture,Chair,3,68.74,0.2,164.98,11.25
+ORD0367,2025-06-21,South,Office Supplies,Stapler,2,33.27,0.1,59.89,15.52
+ORD0368,2025-04-26,West,Technology,Headphones,8,178.84,0.2,1144.56,189.14
+ORD0369,2025-01-09,North,Office Supplies,Paper,1,17.97,0.15,15.27,1.64
+ORD0370,2025-10-09,North,Office Supplies,Notebook,5,23.49,0.1,105.69,23.4
+ORD0371,2025-05-03,East,Technology,Headphones,7,127.31,0.05,846.64,163.05
+ORD0372,2025-08-30,South,Office Supplies,Stapler,1,25.34,0.1,22.81,4.97
+ORD0373,2025-05-30,East,Furniture,Desk,4,251.91,0.1,906.87,88.77
+ORD0374,2025-05-17,South,Office Supplies,Stapler,9,24.14,0.15,184.69,45.49
+ORD0375,2025-11-20,South,Furniture,Chair,8,270.24,0.15,1837.62,170.22
+ORD0376,2025-02-04,North,Furniture,Chair,10,107.96,0.1,971.61,106.54
+ORD0377,2025-09-26,East,Office Supplies,Paper,9,32.87,0.15,251.43,62.53
+ORD0378,2025-09-30,West,Office Supplies,Stapler,9,26.43,0.2,190.27,31.12
+ORD0379,2025-05-19,East,Technology,Keyboard,9,260.26,0.0,2342.35,531.02
+ORD0380,2025-04-06,South,Office Supplies,Pen Set,6,15.5,0.15,79.05,16.11
+ORD0381,2025-01-02,West,Technology,Monitor,9,53.95,0.15,412.71,56.17
+ORD0382,2025-12-08,North,Technology,Keyboard,6,110.22,0.15,562.11,90.86
+ORD0383,2025-12-12,North,Technology,Monitor,1,41.54,0.1,37.38,7.54
+ORD0384,2025-03-29,North,Office Supplies,Pen Set,8,20.89,0.2,133.68,29.7
+ORD0385,2025-01-12,West,Technology,Monitor,6,38.02,0.2,182.51,28.08
+ORD0386,2025-02-14,North,Office Supplies,Stapler,7,36.93,0.15,219.71,40.58
+ORD0387,2025-01-25,West,Technology,Keyboard,6,141.9,0.2,681.12,93.69
+ORD0388,2025-10-31,South,Office Supplies,Pen Set,8,30.66,0.15,208.46,43.56
+ORD0389,2025-11-22,North,Furniture,Bookshelf,2,84.97,0.05,161.43,27.4
+ORD0390,2025-02-25,West,Furniture,Desk,3,352.82,0.1,952.61,105.51
+ORD0391,2025-09-30,North,Furniture,Table,8,494.57,0.0,3956.56,630.51
+ORD0392,2025-03-07,South,Furniture,Table,4,392.09,0.0,1568.34,217.49
+ORD0393,2025-05-15,West,Furniture,Bookshelf,7,184.53,0.0,1291.69,191.5
+ORD0394,2025-08-07,North,Technology,Keyboard,1,263.87,0.1,237.49,31.95
+ORD0395,2025-09-20,East,Furniture,Desk,8,463.96,0.1,3340.49,456.98
+ORD0396,2025-11-16,North,Office Supplies,Paper,10,19.68,0.05,186.94,44.89
+ORD0397,2025-01-17,West,Furniture,Bookshelf,2,247.52,0.05,470.28,61.79
+ORD0398,2025-03-13,West,Office Supplies,Paper,7,3.74,0.0,26.15,7.79
+ORD0399,2025-04-13,East,Furniture,Desk,8,306.28,0.05,2327.7,325.56
+ORD0400,2025-04-24,South,Technology,Monitor,4,123.37,0.1,444.12,76.52
+ORD0401,2025-12-31,West,Technology,Headphones,5,138.03,0.15,586.62,85.68
+ORD0402,2025-10-11,South,Furniture,Chair,4,224.98,0.2,719.94,32.72
+ORD0403,2025-04-27,South,Technology,Headphones,3,192.12,0.0,576.35,118.59
+ORD0404,2025-12-21,North,Technology,Headphones,3,93.25,0.1,251.78,40.69
+ORD0405,2025-07-02,South,Technology,Keyboard,4,108.79,0.1,391.63,75.15
+ORD0406,2025-07-02,East,Technology,Mouse,2,51.15,0.1,92.08,12.28
+ORD0407,2025-06-08,East,Furniture,Table,8,125.89,0.0,1007.09,158.43
+ORD0408,2025-02-22,East,Furniture,Desk,10,498.62,0.15,4238.29,508.18
+ORD0409,2025-12-08,East,Furniture,Chair,5,361.07,0.2,1444.27,129.49
+ORD0410,2025-01-06,North,Furniture,Chair,5,144.74,0.2,578.94,28.63
+ORD0411,2025-03-05,North,Office Supplies,Paper,6,4.28,0.0,25.68,7.82
+ORD0412,2025-03-25,North,Furniture,Desk,6,357.72,0.1,1931.7,296.0
+ORD0413,2025-04-12,West,Office Supplies,Paper,10,5.26,0.15,44.74,9.64
+ORD0414,2025-02-18,South,Technology,Keyboard,10,78.41,0.15,666.46,106.73
+ORD0415,2025-01-07,North,Technology,Mouse,6,287.94,0.15,1468.51,229.15
+ORD0416,2025-09-05,North,Office Supplies,Pen Set,10,7.97,0.1,71.7,15.66
+ORD0417,2025-12-20,South,Furniture,Table,10,150.86,0.0,1508.61,220.24
+ORD0418,2025-02-14,North,Technology,Keyboard,6,67.25,0.05,383.3,86.65
+ORD0419,2025-04-19,East,Office Supplies,Stapler,5,29.21,0.2,116.85,15.67
+ORD0420,2025-07-04,North,Office Supplies,Paper,3,4.52,0.15,11.53,3.36
+ORD0421,2025-12-05,North,Office Supplies,Stapler,10,33.23,0.0,332.31,99.7
+ORD0422,2025-09-11,West,Technology,Headphones,6,149.77,0.2,718.91,114.63
+ORD0423,2025-10-07,South,Furniture,Table,7,380.47,0.1,2396.94,230.66
+ORD0424,2025-08-01,West,Office Supplies,Stapler,2,13.13,0.05,24.95,6.65
+ORD0425,2025-06-02,East,Furniture,Bookshelf,6,475.63,0.05,2711.09,352.81
+ORD0426,2025-03-14,North,Technology,Mouse,8,150.16,0.1,1081.15,194.18
+ORD0427,2025-11-12,South,Office Supplies,Paper,1,4.45,0.15,3.78,-0.8
+ORD0428,2025-10-21,North,Technology,Keyboard,10,216.24,0.05,2054.26,402.98
+ORD0429,2025-01-10,North,Office Supplies,Pen Set,3,30.48,0.2,73.16,12.47
+ORD0430,2025-09-19,North,Office Supplies,Pen Set,7,35.69,0.1,224.84,51.74
+ORD0431,2025-01-31,West,Technology,Headphones,7,156.23,0.15,929.55,146.92
+ORD0432,2025-09-27,South,Technology,Keyboard,6,140.94,0.05,803.37,148.92
+ORD0433,2025-10-29,East,Office Supplies,Pen Set,7,2.62,0.0,18.32,5.82
+ORD0434,2025-02-17,East,Office Supplies,Stapler,8,14.82,0.0,118.6,36.35
+ORD0435,2025-06-08,West,Office Supplies,Pen Set,3,31.67,0.05,90.27,25.47
+ORD0436,2025-02-15,West,Office Supplies,Paper,3,36.93,0.05,105.24,25.7
+ORD0437,2025-07-27,South,Technology,Headphones,4,147.67,0.2,472.54,61.59
+ORD0438,2025-12-05,East,Furniture,Table,10,480.91,0.05,4568.63,693.5
+ORD0439,2025-01-30,East,Furniture,Desk,8,470.72,0.15,3200.91,229.28
+ORD0440,2025-05-26,East,Technology,Monitor,7,143.62,0.15,854.54,134.61
+ORD0441,2025-12-22,North,Office Supplies,Pen Set,7,19.26,0.0,134.81,34.6
+ORD0442,2025-04-20,South,Technology,Mouse,6,51.73,0.0,310.38,64.6
+ORD0443,2025-02-18,East,Furniture,Chair,7,387.68,0.0,2713.76,414.52
+ORD0444,2025-06-28,North,Technology,Keyboard,4,101.45,0.0,405.8,97.99
+ORD0445,2025-07-05,South,Furniture,Bookshelf,1,433.46,0.15,368.44,18.19
+ORD0446,2025-08-30,North,Technology,Mouse,4,50.28,0.0,201.12,41.62
+ORD0447,2025-04-25,North,Office Supplies,Paper,5,7.42,0.05,35.23,10.31
+ORD0448,2025-12-15,East,Office Supplies,Notebook,7,4.91,0.2,27.51,6.56
+ORD0449,2025-07-10,North,Furniture,Bookshelf,2,348.67,0.15,592.73,70.43
+ORD0450,2025-04-15,South,Office Supplies,Stapler,1,11.78,0.2,9.42,0.98
+ORD0451,2025-12-17,East,Technology,Keyboard,10,222.2,0.0,2221.98,451.8
+ORD0452,2025-12-04,South,Technology,Monitor,1,172.73,0.15,146.82,24.91
+ORD0453,2025-07-02,West,Furniture,Chair,6,387.91,0.0,2327.45,393.9
+ORD0454,2025-01-10,North,Office Supplies,Stapler,10,4.38,0.05,41.59,9.54
+ORD0455,2025-08-06,West,Furniture,Desk,2,307.4,0.15,522.58,37.99
+ORD0456,2025-07-22,West,Office Supplies,Stapler,1,12.42,0.1,11.18,2.51
+ORD0457,2025-02-24,South,Technology,Monitor,2,245.23,0.0,490.47,100.44
+ORD0458,2025-08-20,North,Furniture,Chair,5,273.6,0.1,1231.21,140.0
+ORD0459,2025-11-03,West,Furniture,Table,3,181.38,0.05,516.93,63.07
+ORD0460,2025-02-08,West,Furniture,Table,3,291.42,0.05,830.55,115.02
+ORD0461,2025-09-22,East,Technology,Mouse,2,172.61,0.2,276.17,29.09
+ORD0462,2025-02-21,North,Technology,Keyboard,2,102.99,0.0,205.99,40.26
+ORD0463,2025-10-01,West,Technology,Keyboard,1,111.53,0.1,100.38,14.6
+ORD0464,2025-06-02,East,Office Supplies,Pen Set,2,26.38,0.15,44.85,9.06
+ORD0465,2025-01-03,East,Furniture,Table,2,182.2,0.1,327.96,41.65
+ORD0466,2025-12-19,East,Furniture,Chair,3,119.64,0.0,358.93,63.75
+ORD0467,2025-03-02,East,Technology,Keyboard,2,115.53,0.1,207.96,41.6
+ORD0468,2025-08-06,North,Furniture,Chair,10,263.58,0.0,2635.8,382.72
+ORD0469,2025-03-08,West,Furniture,Desk,5,367.78,0.05,1746.97,220.6
+ORD0470,2025-12-07,East,Technology,Mouse,6,35.4,0.1,191.14,38.69
+ORD0471,2025-09-27,West,Furniture,Desk,5,77.84,0.0,389.2,64.78
+ORD0472,2025-10-21,West,Technology,Headphones,5,216.69,0.05,1029.27,208.06
+ORD0473,2025-06-07,East,Technology,Headphones,9,78.57,0.1,636.38,101.07
+ORD0474,2025-06-20,South,Technology,Mouse,4,115.13,0.2,368.43,50.94
+ORD0475,2025-08-20,South,Technology,Mouse,8,59.92,0.2,383.47,42.0
+ORD0476,2025-10-14,North,Office Supplies,Notebook,6,3.25,0.1,17.54,2.99
+ORD0477,2025-11-06,East,Technology,Mouse,3,116.55,0.1,314.69,50.69
+ORD0478,2025-01-07,South,Office Supplies,Paper,4,24.66,0.0,98.66,26.62
+ORD0479,2025-08-31,East,Furniture,Bookshelf,4,237.29,0.15,806.78,87.14
+ORD0480,2025-02-09,West,Technology,Keyboard,2,159.57,0.15,271.26,55.35
+ORD0481,2025-04-16,East,Technology,Headphones,1,261.89,0.05,248.79,42.86
+ORD0482,2025-10-30,North,Technology,Headphones,6,284.19,0.2,1364.12,214.42
+ORD0483,2025-04-02,East,Technology,Headphones,7,226.03,0.0,1582.19,335.69
+ORD0484,2025-10-18,West,Technology,Mouse,7,34.62,0.1,218.08,38.51
+ORD0485,2025-06-18,West,Office Supplies,Paper,5,5.83,0.1,26.24,6.22
+ORD0486,2025-03-26,East,Furniture,Bookshelf,6,170.77,0.1,922.16,98.02
+ORD0487,2025-05-02,North,Office Supplies,Notebook,1,27.04,0.2,21.63,4.29
+ORD0488,2025-07-13,West,Furniture,Desk,6,442.88,0.1,2391.56,226.86
+ORD0489,2025-10-07,West,Technology,Monitor,10,85.65,0.2,685.22,91.92
+ORD0490,2025-08-10,North,Technology,Mouse,1,184.93,0.0,184.93,34.76
+ORD0491,2025-12-07,West,Technology,Headphones,2,208.54,0.05,396.22,63.62
+ORD0492,2025-11-13,West,Office Supplies,Paper,6,39.65,0.15,202.23,38.09
+ORD0493,2025-10-02,South,Technology,Headphones,1,240.68,0.0,240.68,55.51
+ORD0494,2025-08-09,South,Technology,Monitor,8,241.01,0.1,1735.28,228.77
+ORD0495,2025-04-16,East,Office Supplies,Pen Set,6,23.0,0.1,124.21,23.42
+ORD0496,2025-05-31,East,Furniture,Desk,10,295.22,0.05,2804.58,279.36
+ORD0497,2025-02-13,West,Office Supplies,Stapler,6,30.35,0.15,154.8,32.74
+ORD0498,2025-05-17,East,Technology,Headphones,9,188.86,0.05,1614.73,321.55
+ORD0499,2025-12-05,East,Furniture,Desk,5,298.14,0.2,1192.56,115.21
+ORD0500,2025-06-05,South,Furniture,Chair,6,410.67,0.1,2217.62,359.1
